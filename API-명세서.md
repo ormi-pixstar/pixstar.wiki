@@ -186,8 +186,8 @@
     
     ```json
     {
-    	“content”: String,
-    	“image_url”: String,
+    	“content” : String,
+    	“image_url” : String,
     }
     ```
     
@@ -199,12 +199,12 @@
     	    "status" : 201,
     	    "data" :
     	    {
-    	        “content”: String,
-    	        “image_url”: String,
-    	        “writer”: Int,
-    	        “like”: Int,
-    	        “create_at”: String,
-    	        “updated_at”: String
+    	        “content” : String,
+    	        “image_url” : String,
+    	        “writer” : Int,
+    	        “like” : Int,
+    	        “create_at” : Date,
+    	        “updated_at” : Date
     	    }
         }
         ```
@@ -213,7 +213,7 @@
         
         ```json
         {
-        	"status " : 400,
+            "status" : 400,
         }
         ```
         
@@ -259,7 +259,7 @@
         
         ```json
         {
-        	"status " : 400,
+            "status" : 400,
         }
         ```
         
@@ -289,7 +289,7 @@
         
         ```json
         {
-        	"status " : 400,
+            "status" : 400,
         }
         ```
         
@@ -319,7 +319,7 @@
         
         ```json
         {
-        	"status " : 400,
+            "status" : 400,
         }
         ```
         
@@ -353,7 +353,7 @@
         
         ```json
         {
-        	"status " : 400,
+            "status" : 400,
         }
         ```
         
@@ -383,7 +383,7 @@
         
         ```json
         {
-        	"status " : 400,
+            "status" : 400,
         }
         ```
         
@@ -425,7 +425,7 @@
         
         ```json
         {
-            "status " : 400,
+            "status" : 400,
         }
         ```
         

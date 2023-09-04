@@ -197,15 +197,6 @@
         ```json
         {
     	    "status" : 201,
-    	    "data" :
-    	    {
-    	        "content" : String,
-    	        "image_url" : String,
-    	        "writer" : Int,
-    	        "like" : Int,
-    	        "created_at" : Date,
-    	        "updated_at" : Date
-    	    }
         }
         ```
         
@@ -229,6 +220,7 @@
         
         ```json
         {
+    	    "status" : 200,
     	    "results": [
             {
                 "id": Int,
@@ -245,9 +237,9 @@
                 "like": []
             }, ...
     	    ],
-    	        "count": Int,
-    	        "next": String,
-    	        "previous": String
+    	    "count": Int,
+    	    "next": String,
+    	    "previous": String
         }
         ```
         
@@ -263,7 +255,21 @@
         
         ```json
         {
-        	"status" : 200,
+            "status" : 200,
+            {
+                "id": Int,
+                "writer": {
+                    "id": Int,
+                    "email": String,
+                    "username": String,
+                    "image_url": String
+                },
+                "image_urls": String,
+                "content": String,
+                "created_at": Date,
+                "updated_at": Date,
+                "like": []
+            }
         }
         ```
         
@@ -285,7 +291,10 @@
 - Request
     
     ```json
-    
+    {
+    	"content" : String,
+    	"image_url" : String,
+    }
     ```
     
 - Response
@@ -293,7 +302,7 @@
         
         ```json
         {
-        	"status" : 400,
+        	"status" : 201,
         }
         ```
         
@@ -301,7 +310,7 @@
         
         ```json
         {
-            "status" : 400,
+    	    "status" : 400,
         }
         ```
         
@@ -312,18 +321,12 @@
 
 - Description:
 - URL: `DELETE` /post/detail/{id}/delete/
-- Request
-    
-    ```json
-    
-    ```
-    
 - Response
     - Success
         
         ```json
         {
-        	"status" : 400,
+        	"status" : 204,
         }
         ```
         
@@ -345,19 +348,13 @@
     - 최신순
     `GET` /list?search=검색어&sort=desc/
     - 인기순
-    `GET` /list?search=검색어&sort=likes/
-- Request
-    
-    ```json
-    
-    ```
-    
+    `GET` /list?search=검색어&sort=likes/   
 - Response
     - Success
         
         ```json
         {
-        	"status" : 400,
+        	"status" : 200,
         }
         ```
         
@@ -376,18 +373,12 @@
 
 - Description:
 - URL: `PUT` /post/detail/{id}/like/
-- Request
-    
-    ```json
-    
-    ```
-    
 - Response
     - Success
         
         ```json
         {
-        	"status" : 400,
+        	"status" : 200,
         }
         ```
         

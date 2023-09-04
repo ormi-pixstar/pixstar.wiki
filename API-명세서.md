@@ -14,9 +14,9 @@
     ```json
     {
         "username" : String,
-    	"email" : String,
-    	"password" : String,
-    	"confirm_password" : String
+        "email" : String,
+        "password" : String,
+        "confirm_password" : String
     }
     ```
     
@@ -25,8 +25,8 @@
         
         ```json
         { 
-        	"status" : 201,
-        	"message" : "Signup is successful"
+                "status" : 201,
+                "message" : "Signup is successful"
         }
         ```
         
@@ -35,8 +35,8 @@
         ```json
         # 가입하려는 이메일 존재
         { 
-        	"status " : 400, 
-        	"email": ["user의 email은/는 이미 존재합니다."]
+                "status " : 400, 
+                "email": ["user의 email은/는 이미 존재합니다."]
         }
         ```
         
@@ -51,8 +51,8 @@
     
     ```json
     {
-    	"email" : String,
-    	"password" : String
+        "email" : String,
+        "password" : String
     }
     ```
     
@@ -61,12 +61,12 @@
         
         ```json
         {
-        	"status" : 201,
-            "message": "로그인 완료",
-            "user": {
-                "id": Int,
-                "username": String
-            }
+                "status" : 201,
+                "message": "로그인 완료",
+                "user": {
+                        "id": Int,
+                        "username": String
+                }
         }
         ```
         

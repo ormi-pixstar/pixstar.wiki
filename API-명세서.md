@@ -154,10 +154,10 @@
     
     ```json
     {
-    	"confirm_password" : String,
-    	"username" : String,
-    	"email" : String,
-    	"password" : String
+        "confirm_password" : String,
+        "username" : String,
+        "email" : String,
+        "password" : String
     }
     ```
     

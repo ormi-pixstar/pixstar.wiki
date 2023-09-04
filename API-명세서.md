@@ -8,7 +8,7 @@
     
     ```json
     {
-        "username" : "String",
+        "username" : String,
         "email" : String,
         "password" : String,
         "confirm_password" : String
@@ -30,7 +30,7 @@
         ```json
         # 가입하려는 이메일 존재
         { 
-            "status " : 400, 
+            "status" : 400, 
             "email": ["user의 email은/는 이미 존재합니다."]
         }
         ```
@@ -70,7 +70,7 @@
         ```json
         # 이메일 또는 비밀번호 불일치
         {
-            "status " : 400, 
+            "status" : 400, 
             "detail": [
                 "이메일, 비밀번호를 확인해 주세요."
             ]
@@ -89,7 +89,7 @@
         
         ```json
         {
-            "status " : 200,
+            "status" : 200,
             "message": "Successfully logged out"
         }
         ```
@@ -106,7 +106,7 @@
         
         ```json
         {
-            "status " : 200,
+            "status" : 200,
             "message": "회원 탈퇴"
         }
         ```
@@ -124,7 +124,7 @@
         
         ```json
         {
-            "status " : 200,
+            "status" : 200,
             "user" : {
                 "id": 1,
                 "email": "test@email.com",
@@ -157,7 +157,7 @@
         
         ```json
         {
-            "status " : 200,
+            "status" : 200,
             "message": "프로필 수정 완료"
         }
         ```
@@ -167,7 +167,7 @@
         ```json
         # 현재 비밀번호 불일치
         {
-    	    "status " : 400,
+    	    "status" : 400,
     	    "password": [
     	        "비밀번호가 올바르지 않습니다."
     	    ]
@@ -186,8 +186,8 @@
     
     ```json
     {
-    	“content” : String,
-    	“image_url” : String,
+    	"content" : String,
+    	"image_url" : String,
     }
     ```
     
@@ -199,12 +199,12 @@
     	    "status" : 201,
     	    "data" :
     	    {
-    	        “content” : String,
-    	        “image_url” : String,
-    	        “writer” : Int,
-    	        “like” : Int,
-    	        “created_at” : Date,
-    	        “updated_at” : Date
+    	        "content" : String,
+    	        "image_url" : String,
+    	        "writer" : Int,
+    	        "like" : Int,
+    	        "created_at' : Date,
+    	        "updated_at" : Date
     	    }
         }
         ```
@@ -229,7 +229,7 @@
         
         ```json
         {
-    	    "status " : 200,
+    	    "status" : 200,
             {
                 "results" : [],
                 "count" : Int,
@@ -251,7 +251,7 @@
         
         ```json
         {
-        	"status " : 200,
+        	"status" : 200,
         }
         ```
         
@@ -281,7 +281,7 @@
         
         ```json
         {
-        	"status " : 400,
+        	"status" : 400,
         }
         ```
         
@@ -311,7 +311,7 @@
         
         ```json
         {
-        	"status " : 400,
+        	"status" : 400,
         }
         ```
         
@@ -345,7 +345,7 @@
         
         ```json
         {
-        	"status " : 400,
+        	"status" : 400,
         }
         ```
         
@@ -375,7 +375,7 @@
         
         ```json
         {
-        	"status " : 400,
+        	"status" : 400,
         }
         ```
         
@@ -408,7 +408,7 @@
         
         ```json
         {
-            "status " : 201,
+            "status" : 201,
             {
                 "post": Int,
                 "id": Int,
@@ -449,7 +449,7 @@
         
         ```json
         {
-            "status " : 201,
+            "status" : 201,
             {
                 "post": Int,
                 "id": Int,
@@ -466,7 +466,7 @@
         
         ```json
         {
-            "status " : 400,
+            "status" : 400,
         }
         ```
         
@@ -482,7 +482,7 @@
         
         ```json
         {
-            "status " : 200,
+            "status" : 200,
             {
                 "post": Int,
                 "id": Int,
@@ -499,7 +499,7 @@
          
         ```json
         {
-            "status " : 400,
+            "status" : 400,
         }
         ```
         
@@ -523,7 +523,7 @@
         
         ```json
         {
-            "status " : 200,
+            "status" : 200,
             {
                 "post": Int,
                 "id": Int,
@@ -540,7 +540,7 @@
         
         ```json
         {
-            "status " : 400,
+            "status" : 400,
         }
         ```
         
@@ -556,7 +556,7 @@
         
         ```json
         {
-            "status " : 204,
+            "status" : 204,
             "message" : "삭제되었습니다."
         }
         ```
@@ -565,7 +565,7 @@
         
         ```json
         {
-            "status " : 400,
+            "status" : 400,
         }
         ```
         

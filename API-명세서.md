@@ -231,10 +231,10 @@
         {
     	    "status " : 200,
             {
-                "results": [],
-                "count": Int,
-                "next": null,
-                "previous": null
+                "results" : [],
+                "count" : Int,
+                "next" : null,
+                "previous" : null
     	    }
         }
         ```

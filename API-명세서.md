@@ -60,7 +60,6 @@
     - Success
         
         ```json
-        # 이메일 또는 비밀번호 불일치
         {
         	"status" : 201,
             "message": "로그인 완료",
@@ -74,6 +73,7 @@
     - Fail
         
         ```json
+        # 이메일 또는 비밀번호 불일치
         {
         	"status " : 400, 
         	"detail": [

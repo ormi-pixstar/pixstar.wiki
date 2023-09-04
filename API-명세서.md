@@ -8,7 +8,7 @@
 
 ### 1.1 회원가입
 
-- URL: `POST` /users/signin/
+- URL: '<span style="color:green">POST<span>' /users/signin/
 - Request
     
     ```json

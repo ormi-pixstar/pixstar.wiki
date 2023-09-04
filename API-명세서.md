@@ -229,13 +229,25 @@
         
         ```json
         {
-    	    "status" : 200,
+    	    "results": [
             {
-                "results" : [],
-                "count" : Int,
-                "next" : null,
-                "previous" : null
-    	    }
+                "id": Int,
+                "writer": {
+                    "id": Int,
+                    "email": String,
+                    "username": String,
+                    "image_url": String
+                },
+                "image_urls": String,
+                "content": String,
+                "created_at": Date,
+                "updated_at": Date,
+                "like": []
+            }, ...
+    	    ],
+    	        "count": Int,
+    	        "next": String,
+    	        "previous": String
         }
         ```
         

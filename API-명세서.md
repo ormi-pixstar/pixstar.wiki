@@ -1,14 +1,9 @@
 ## API 명세
 
----
-
 ## 1. User
-
----
-
 ### 1.1 회원가입
 
-- URL: <span style="color:yellow">POST<span> /users/signin/
+- URL: 'POST' /users/signin/
 - Request
     
     ```json

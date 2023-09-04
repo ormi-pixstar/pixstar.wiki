@@ -449,7 +449,7 @@
 ### 4.2 대댓글 생성
 
 - Description:
-- URL: `POST` /post/detail/{post_id}/comment/
+- URL: `POST` /post/detail/{post_id}/comment/{comment_id}/
 - Request
     
     ```json
@@ -490,7 +490,7 @@
 ### 4.3 댓글 조회
 
 - Description:
-- URL: `GET` /post/detail/{post_id}/comment/{comment_id}
+- URL: `GET` /post/detail/{post_id}/comment/
 - Response
     - Success
         
@@ -523,7 +523,7 @@
 ### 4.4 댓글 수정
 
 - Description:
-- URL: `PUT` /post/detail/{post_id}/comment/{comment_id}
+- URL: `PUT` /post/detail/{post_id}/comment/{comment_id}/
 - Request
     
     ```json
@@ -564,7 +564,7 @@
 ### 4.5 댓글 삭제
 
 - Description:
-- URL: `DELETE` /post/detail/{post_id}/comment/{comment_id}
+- URL: `DELETE` /post/detail/{post_id}/comment/{comment_id}/
 - Response
     - Success
         

@@ -412,6 +412,7 @@
             {
                 "post": Int,
                 "id": Int,
+                "writer" : User,
                 "parent": Int,
                 "comment": String,
                 "created_at": Date,
@@ -453,6 +454,7 @@
             {
                 "post": Int,
                 "id": Int,
+                "writer" : User,
                 "parent": Int,
                 "comment": String,
                 "created_at": Date,
@@ -486,6 +488,7 @@
             {
                 "post": Int,
                 "id": Int,
+                "writer" : User,
                 "parent": Int,
                 "comment": String,
                 "created_at": Date,
@@ -527,6 +530,7 @@
             {
                 "post": Int,
                 "id": Int,
+                "writer" : User,
                 "parent": Int,
                 "comment": String,
                 "created_at": Date,

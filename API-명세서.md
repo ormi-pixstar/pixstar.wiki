@@ -203,7 +203,7 @@
     	        “image_url” : String,
     	        “writer” : Int,
     	        “like” : Int,
-    	        “create_at” : Date,
+    	        “created_at” : Date,
     	        “updated_at” : Date
     	    }
         }

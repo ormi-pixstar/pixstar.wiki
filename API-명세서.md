@@ -35,8 +35,8 @@
         ```json
         # 가입하려는 이메일 존재
         { 
-                "status " : 400, 
-                "email": ["user의 email은/는 이미 존재합니다."]
+            "status " : 400, 
+            "email": ["user의 email은/는 이미 존재합니다."]
         }
         ```
         
@@ -61,12 +61,12 @@
         
         ```json
         {
-                "status" : 201,
-                "message": "로그인 완료",
-                "user": {
-                        "id": Int,
-                        "username": String
-                }
+            "status" : 201,
+            "message": "로그인 완료",
+            "user": {
+                "id": Int,
+                "username": String
+            }
         }
         ```
         
@@ -75,10 +75,10 @@
         ```json
         # 이메일 또는 비밀번호 불일치
         {
-        	"status " : 400, 
-        	"detail": [
-        	    "이메일, 비밀번호를 확인해 주세요."
-        	]
+            "status " : 400, 
+            "detail": [
+                "이메일, 비밀번호를 확인해 주세요."
+            ]
         }
         ```
         
@@ -94,8 +94,8 @@
         
         ```json
         {
-        	"status " : 200,
-        	"message": "Successfully logged out"
+            "status " : 200,
+            "message": "Successfully logged out"
         }
         ```
         
@@ -111,8 +111,8 @@
         
         ```json
         {
-        	"status " : 200,
-        	"message": "회원 탈퇴"
+            "status " : 200,
+            "message": "회원 탈퇴"
         }
         ```
         
@@ -132,13 +132,13 @@
         
         ```json
         {
-        	"status " : 200,
-        	"user" : {
-        		"id": 1,
-        		"email": "test@email.com",
-        		"username": "test",
-        		"image_url": null
-        	}
+            "status " : 200,
+            "user" : {
+                "id": 1,
+                "email": "test@email.com",
+                "username": "test",
+                "image_url": null
+            }
         }
         ```
         
@@ -166,8 +166,8 @@
         
         ```json
         {
-        	"status " : 200,
-        	"message": "프로필 수정 완료"
+            "status " : 200,
+            "message": "프로필 수정 완료"
         }
         ```
         
@@ -176,10 +176,10 @@
         ```json
         # 현재 비밀번호 불일치
         {
-        	"status " : 400,
-        	"password": [
-                "비밀번호가 올바르지 않습니다."
-           ]
+    	    "status " : 400,
+    	    "password": [
+    	        "비밀번호가 올바르지 않습니다."
+    	    ]
         }
         ```
         
@@ -209,16 +209,16 @@
         
         ```json
         {
-        	"status" : 201,
-        	"data" :
-        	{
-        		“content”: String,
-        		“image_url”: String,
-        		“writer”: Int,
-        		“like”: Int,
-        		“create_at”: String,
-        		“updated_at”: String
-        	}
+    	    "status" : 201,
+    	    "data" :
+    	    {
+    	        “content”: String,
+    	        “image_url”: String,
+    	        “writer”: Int,
+    	        “like”: Int,
+    	        “create_at”: String,
+    	        “updated_at”: String
+    	    }
         }
         ```
         
@@ -243,13 +243,13 @@
         
         ```json
         {
-        	"status " : 200,
-        	{
-            "results": [],
-            "count": Int,
-            "next": null,
-            "previous": null
-        	}
+    	    "status " : 200,
+            {
+                "results": [],
+                "count": Int,
+                "next": null,
+                "previous": null
+    	    }
         }
         ```
         

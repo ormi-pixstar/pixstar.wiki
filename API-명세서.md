@@ -412,7 +412,9 @@
 - Request
     
     ```json
-    
+    {
+        "comment" : String
+    }
     ```
     
 - Response
@@ -420,7 +422,16 @@
         
         ```json
         {
-        	"status " : 400,
+            "status " : 201,
+            {
+                "post": Int,
+                "id": Int,
+                "parent": Int,
+                "comment": String,
+                "created_at": Date,
+                "updated_at": Date,
+                "reply": []
+            }
         }
         ```
         
@@ -428,7 +439,7 @@
         
         ```json
         {
-        	"status " : 400,
+            "status " : 400,
         }
         ```
         
@@ -442,7 +453,9 @@
 - Request
     
     ```json
-    
+    {
+        "comment" : String
+    }
     ```
     
 - Response
@@ -450,7 +463,16 @@
         
         ```json
         {
-        	"status " : 400,
+            "status " : 201,
+            {
+                "post": Int,
+                "id": Int,
+                "parent": Int,
+                "comment": String,
+                "created_at": Date,
+                "updated_at": Date,
+                "reply": []
+            }
         }
         ```
         
@@ -458,7 +480,7 @@
         
         ```json
         {
-        	"status " : 400,
+            "status " : 400,
         }
         ```
         
@@ -468,27 +490,30 @@
 ### 4.3 댓글 조회
 
 - Description:
-- URL: `GET` /post/detail/{post_id}/comment/
-- Request
-    
-    ```json
-    
-    ```
-    
+- URL: `GET` /post/detail/{post_id}/comment/{comment_id}
 - Response
     - Success
         
         ```json
         {
-        	"status " : 400,
+            "status " : 200,
+            {
+                "post": Int,
+                "id": Int,
+                "parent": Int,
+                "comment": String,
+                "created_at": Date,
+                "updated_at": Date,
+                "reply": []
+            }
         }
         ```
         
     - Fail
-        
+         
         ```json
         {
-        	"status " : 400,
+            "status " : 400,
         }
         ```
         
@@ -498,11 +523,13 @@
 ### 4.4 댓글 수정
 
 - Description:
-- URL: `PUT` /post/detail/{post_id}/comment/
+- URL: `PUT` /post/detail/{post_id}/comment/{comment_id}
 - Request
     
     ```json
-    
+    {
+        "comment" : String
+    }
     ```
     
 - Response
@@ -510,7 +537,16 @@
         
         ```json
         {
-        	"status " : 400,
+            "status " : 200,
+            {
+                "post": Int,
+                "id": Int,
+                "parent": Int,
+                "comment": String,
+                "created_at": Date,
+                "updated_at": Date,
+                "reply": []
+            }
         }
         ```
         
@@ -518,7 +554,7 @@
         
         ```json
         {
-        	"status " : 400,
+            "status " : 400,
         }
         ```
         
@@ -528,19 +564,14 @@
 ### 4.5 댓글 삭제
 
 - Description:
-- URL: `DELETE` /post/detail/{post_id}/comment/
-- Request
-    
-    ```json
-    
-    ```
-    
+- URL: `DELETE` /post/detail/{post_id}/comment/{comment_id}
 - Response
     - Success
         
         ```json
         {
-        	"status " : 400,
+            "status " : 204,
+            "message" : "삭제되었습니다."
         }
         ```
         
@@ -548,7 +579,7 @@
         
         ```json
         {
-        	"status " : 400,
+            "status " : 400,
         }
         ```
         

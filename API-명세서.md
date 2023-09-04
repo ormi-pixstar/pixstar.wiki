@@ -149,7 +149,6 @@
 
 - Description:
 - URL: `PUT` /user/profile/update/
-- Method:
 - Request
     
     ```json
@@ -194,7 +193,6 @@
 
 - Description:
 - URL: `POST` /user/profile/update/
-- Method:
 - Request
     
     ```json
@@ -237,7 +235,6 @@
 
 - Description:
 - URL: `GET` /post/list/
-- Method:
 - Response
     - Success
         
@@ -260,7 +257,6 @@
 
 - Description:
 - URL: `GET` /post/detail/{id}/
-- Method:
 - Response
     - Success
         
@@ -285,7 +281,6 @@
 
 - Description:
 - URL: `PUT` /post/detail/{id}/
-- Method:
 - Request
     
     ```json
@@ -316,7 +311,6 @@
 
 - Description:
 - URL: `DELETE` /post/detail/{id}/delete/
-- Method:
 - Request
     
     ```json
@@ -351,7 +345,6 @@
     `GET` /list?search=검색어&sort=desc/
     - 인기순
     `GET` /list?search=검색어&sort=likes/
-- Method:
 - Request
     
     ```json
@@ -382,7 +375,6 @@
 
 - Description:
 - URL: `PUT` /post/detail/{id}/like/
-- Method:
 - Request
     
     ```json
@@ -417,7 +409,6 @@
 
 - Description:
 - URL: `POST` /post/detail/{post_id}/comment/
-- Method:
 - Request
     
     ```json
@@ -448,7 +439,6 @@
 
 - Description:
 - URL: `POST` /post/detail/{post_id}/comment/
-- Method:
 - Request
     
     ```json
@@ -479,7 +469,6 @@
 
 - Description:
 - URL: `GET` /post/detail/{post_id}/comment/
-- Method:
 - Request
     
     ```json
@@ -510,7 +499,6 @@
 
 - Description:
 - URL: `PUT` /post/detail/{post_id}/comment/
-- Method:
 - Request
     
     ```json
@@ -541,7 +529,6 @@
 
 - Description:
 - URL: `DELETE` /post/detail/{post_id}/comment/
-- Method:
 - Request
     
     ```json

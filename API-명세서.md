@@ -25,8 +25,8 @@
         
         ```json
         { 
-                "status" : 201,
-                "message" : "Signup is successful"
+            "status" : 201,
+            "message" : "Signup is successful"
         }
         ```
         
